@@ -1,0 +1,12 @@
+Assignment: Personal Budget Tracker (Console Application)
+
+Objective
+
+The purpose of this assignment is to practice fundamental programming concepts including:
+
+*User input and output
+*Loops and conditionals
+*Data storage using collections
+*Method design and program organization
+
+   You will create a console-based application that allows a user to track and review personal expenses.
